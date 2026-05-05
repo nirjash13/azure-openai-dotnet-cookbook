@@ -1,6 +1,6 @@
 # azure-openai-dotnet-cookbook
 
-> Production-grade C# / .NET 8 patterns for building with Azure OpenAI.
+> Production-grade C# / .NET 10 patterns for building with Azure OpenAI.
 > Maintained by [Safkat Nirjash](https://nirjash.com) — AI Engineering Lead.
 
 Most Azure OpenAI samples online are toy notebooks. This cookbook is the opposite: each recipe is a small, runnable C# snippet that mirrors something I've actually shipped in production — with the gotchas, the cost notes, and the failure modes called out.
@@ -22,7 +22,7 @@ Most Azure OpenAI samples online are toy notebooks. This cookbook is the opposit
 
 ## Why this exists
 
-I'm currently building an AI-integrated analytics platform on .NET 8 + Azure OpenAI. Every recipe here is something I needed, couldn't find a good answer for, and reverse-engineered from production traffic. Putting them out so the next engineer doesn't have to.
+I'm currently building an AI-integrated analytics platform on .NET 10 + Azure OpenAI. Every recipe here is something I needed, couldn't find a good answer for, and reverse-engineered from production traffic. Putting them out so the next engineer doesn't have to.
 
 ## Running a recipe
 
@@ -40,7 +40,7 @@ Use `user-secrets`, environment variables, or Managed Identity in production. **
 
 ## Conventions
 
-- **.NET 8** target framework, nullable enabled, `LangVersion=latest`
+- **.NET 10 (LTS)** target framework, nullable enabled, `LangVersion=latest`
 - One project per recipe, kept small enough to read in one sitting
 - Cost notes at the top of every README (`# ~$0.001 per call`)
 - Failure modes documented inline as `// FAILS WHEN: ...`
