@@ -1,0 +1,32 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+## Secrets
+appsettings.Local.json
+appsettings.Development.json
+*.local.json
+.env
+.env.*
+!.env.example
+secrets/
+**/secrets.json
+
+## IDE
+.idea/
+.vscode/
+*.swp
+
+## Build outputs
+artifacts/
+TestResults/
+coverage*
+
+## OS
+Thumbs.db
+.DS_Store
